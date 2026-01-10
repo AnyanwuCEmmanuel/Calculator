@@ -1,5 +1,5 @@
 :root {
-    --accent: #a0522d; /* JACE signature brown */
+    --accent: #a0522d;
     --transition: all 0.35s ease;
 }
 
@@ -103,4 +103,5 @@ button:focus {
     color: #000;
     grid-column: span 2;
     font-weight: bold;
+
 }
